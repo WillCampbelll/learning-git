@@ -1,0 +1,244 @@
+:root {
+  --cream: #f5f0e6;
+  --cream-dark: #ebe4d4;
+  --gold: #a67c52;
+  --gold-dark: #8b6544;
+  --gold-light: #c9a882;
+  --text: #2c2419;
+  --text-muted: #5c5248;
+  --accent: #d4a574;
+  --card-bg: #fffdf8;
+  --shadow: rgba(44, 36, 25, 0.08);
+  --conflict: #c45c4a;
+  --success: #5a8f6e;
+  --remote: #6b8cae;
+  --local: #a67c52;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  background: var(--cream);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+/* Header */
+.site-header {
+  background: linear-gradient(135deg, var(--cream-dark) 0%, var(--cream) 100%);
+  border-bottom: 2px solid var(--gold-light);
+  padding: 2.5rem 1.5rem 2rem;
+  text-align: center;
+}
+
+.site-header h1 {
+  margin: 0 0 0.5rem;
+  font-size: clamp(1.75rem, 5vw, 2.75rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.site-header .subtitle {
+  margin: 0 auto;
+  max-width: 42rem;
+  color: var(--text-muted);
+  font-size: 1.05rem;
+}
+
+/* Nav */
+.concept-nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--card-bg);
+  border-bottom: 1px solid var(--gold-light);
+  box-shadow: 0 2px 12px var(--shadow);
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.concept-nav ul {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 0.25rem;
+  list-style: none;
+  margin: 0;
+  padding: 0.5rem 1rem;
+  min-width: max-content;
+}
+
+.concept-nav a {
+  display: block;
+  padding: 0.4rem 0.75rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--gold-dark);
+  text-decoration: none;
+  border-radius: 999px;
+  white-space: nowrap;
+  transition: background 0.2s, color 0.2s;
+}
+
+.concept-nav a:hover,
+.concept-nav a:focus {
+  background: var(--cream-dark);
+  color: var(--text);
+}
+
+/* Main layout */
+main {
+  max-width: 56rem;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 4rem;
+}
+
+/* Concept cards */
+.concept {
+  background: var(--card-bg);
+  border-radius: 12px;
+  border: 1px solid var(--gold-light);
+  box-shadow: 0 4px 24px var(--shadow);
+  margin-bottom: 2.5rem;
+  overflow: hidden;
+}
+
+.concept-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 1.25rem 1.5rem 0;
+}
+
+.concept-bullet {
+  flex-shrink: 0;
+  width: 12px;
+  height: 12px;
+  margin-top: 0.45rem;
+  background: var(--gold);
+  transform: rotate(45deg);
+}
+
+.concept-header h2 {
+  margin: 0;
+  font-size: 1.5rem;
+  color: var(--gold-dark);
+}
+
+.concept-tagline {
+  margin: 0.25rem 0 0;
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.concept-body {
+  padding: 1rem 1.5rem 1.5rem;
+}
+
+.concept-body h3 {
+  margin: 1.25rem 0 0.5rem;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--gold);
+}
+
+.concept-body h3:first-child {
+  margin-top: 0;
+}
+
+.concept-body p,
+.concept-body ul {
+  margin: 0 0 0.75rem;
+  color: var(--text);
+}
+
+.concept-body ul {
+  padding-left: 1.25rem;
+}
+
+.concept-body li {
+  margin-bottom: 0.35rem;
+}
+
+/* Animation panel */
+.animation-panel {
+  margin: 1rem 0 0;
+  padding: 1rem;
+  background: var(--cream);
+  border-radius: 8px;
+  border: 1px dashed var(--gold-light);
+}
+
+.animation-panel svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 220px;
+}
+
+.animation-label {
+  text-align: center;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin-top: 0.5rem;
+  font-style: italic;
+}
+
+/* Resources */
+.resources {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.resources li {
+  margin-bottom: 0.5rem;
+}
+
+.resources a {
+  color: var(--gold-dark);
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.2s;
+}
+
+.resources a:hover {
+  border-bottom-color: var(--gold);
+}
+
+.resources .source {
+  font-weight: 400;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+/* Footer */
+.site-footer {
+  text-align: center;
+  padding: 2rem 1rem;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  border-top: 1px solid var(--gold-light);
+}
+
+/* SVG shared styles */
+svg text {
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+.mono {
+  font-family: ui-monospace, "Cascadia Code", monospace;
+  font-size: 11px;
+}
