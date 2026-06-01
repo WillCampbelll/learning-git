@@ -173,11 +173,36 @@ main {
 
 /* Animation panel */
 .animation-panel {
+  position: relative;
   margin: 1rem 0 0;
   padding: 1rem;
   background: var(--cream);
   border-radius: 8px;
   border: 1px dashed var(--gold-light);
+}
+
+.replay-btn {
+  position: absolute;
+  top: 0.55rem;
+  right: 0.55rem;
+  background: var(--cream-dark);
+  border: 1px solid var(--gold-light);
+  border-radius: 999px;
+  color: var(--gold-dark);
+  cursor: pointer;
+  font-size: 0.7rem;
+  font-weight: 600;
+  padding: 0.2rem 0.6rem;
+  line-height: 1.5;
+  transition: background 0.15s, color 0.15s;
+  z-index: 1;
+}
+
+.replay-btn:hover,
+.replay-btn:focus-visible {
+  background: var(--gold-light);
+  color: var(--text);
+  outline: none;
 }
 
 .animation-panel svg {
