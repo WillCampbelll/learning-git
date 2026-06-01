@@ -48,6 +48,7 @@
           <li>Keep repos focused: one product or library per repo is easier to navigate.</li>
         </ul>
         <div class="animation-panel" id="panel-repo">
+          <button class="replay-btn" data-anim="repo" aria-label="Replay animation">↺ Replay</button>
           <svg id="anim-repo" viewBox="0 0 360 160" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Animation: files inside a Git-tracked folder">
             <rect class="repo-folder" x="120" y="40" width="120" height="90" rx="6" fill="#ebe4d4" stroke="#a67c52" stroke-width="2"/>
             <rect class="repo-file" x="135" y="58" width="90" height="12" rx="2" fill="#fff" stroke="#c9a882"/>
@@ -88,6 +89,7 @@
           <li>Fork + clone when contributing to someone else's project you don't own.</li>
         </ul>
         <div class="animation-panel" id="panel-clone">
+          <button class="replay-btn" data-anim="clone" aria-label="Replay animation">↺ Replay</button>
           <svg id="anim-clone" viewBox="0 0 360 160" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Animation: code copying from remote to local">
             <rect class="remote-box" x="40" y="45" width="80" height="70" rx="6" fill="#6b8cae" opacity="0.9"/>
             <text x="80" y="72" text-anchor="middle" fill="#fff" font-size="11" font-weight="bold">Remote</text>
@@ -136,6 +138,7 @@
           <li>Long-lived branches that diverge far from main are harder to merge.</li>
         </ul>
         <div class="animation-panel" id="panel-branch">
+          <button class="replay-btn" data-anim="branch" aria-label="Replay animation">↺ Replay</button>
           <svg id="anim-branch" viewBox="0 0 360 160" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Animation: main line splitting into a feature branch">
             <path class="main-line" d="M 50 120 L 180 120" fill="none" stroke="#a67c52" stroke-width="3"/>
             <circle class="branch-point" cx="120" cy="120" r="6" fill="#a67c52"/>
@@ -177,6 +180,7 @@
           <li>Stage intentionally with <code>git add -p</code> to avoid mixing unrelated changes.</li>
         </ul>
         <div class="animation-panel" id="panel-commit">
+          <button class="replay-btn" data-anim="commit" aria-label="Replay animation">↺ Replay</button>
           <svg id="anim-commit" viewBox="0 0 360 160" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Animation: new snapshot stacking on history">
             <rect class="working-tree" x="50" y="30" width="100" height="50" rx="4" fill="#ebe4d4" stroke="#c9a882" stroke-dasharray="4 2"/>
             <text x="100" y="58" text-anchor="middle" font-size="10" fill="#5c5248">working tree</text>
@@ -217,6 +221,7 @@
           <li>Never force-push to shared branches like <code>main</code> without team agreement.</li>
         </ul>
         <div class="animation-panel" id="panel-pushpull">
+          <button class="replay-btn" data-anim="pushpull" aria-label="Replay animation">↺ Replay</button>
           <svg id="anim-pushpull" viewBox="0 0 360 160" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Animation: push and pull between local and remote">
             <rect x="40" y="35" width="90" height="100" rx="6" fill="#a67c52"/>
             <text x="85" y="58" text-anchor="middle" fill="#fff" font-size="11" font-weight="bold">Local</text>
@@ -257,6 +262,7 @@
           <li>Large generated files (lockfiles, builds) can clutter diffs; consider <code>.gitattributes</code>.</li>
         </ul>
         <div class="animation-panel" id="panel-diff">
+          <button class="replay-btn" data-anim="diff" aria-label="Replay animation">↺ Replay</button>
           <svg id="anim-diff" viewBox="0 0 360 160" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Animation: side-by-side code diff">
             <rect class="diff-left" x="30" y="35" width="130" height="90" rx="4" fill="#fff" stroke="#c9a882"/>
             <text x="95" y="52" text-anchor="middle" font-size="10" fill="#5c5248">branch A</text>
@@ -299,6 +305,7 @@
           <li>Merge commits preserve full history but can look busy; squashing is an alternative on PRs.</li>
         </ul>
         <div class="animation-panel" id="panel-merge">
+          <button class="replay-btn" data-anim="merge" aria-label="Replay animation">↺ Replay</button>
           <svg id="anim-merge" viewBox="0 0 360 160" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Animation: feature branch merging into main">
             <path class="merge-main" d="M 40 110 L 220 110" fill="none" stroke="#a67c52" stroke-width="3"/>
             <path class="merge-feature" d="M 120 110 L 120 55 L 200 55" fill="none" stroke="#6b8cae" stroke-width="3"/>
@@ -340,6 +347,7 @@
           <li>Interactive rebase (<code>git rebase -i</code>) squashes, reorders, or edits commits — use carefully.</li>
         </ul>
         <div class="animation-panel" id="panel-rebase">
+          <button class="replay-btn" data-anim="rebase" aria-label="Replay animation">↺ Replay</button>
           <svg id="anim-rebase" viewBox="0 0 360 160" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Animation: commits replayed onto updated main">
             <path class="rebase-main" d="M 40 115 L 300 115" fill="none" stroke="#a67c52" stroke-width="3"/>
             <circle cx="80" cy="115" r="6" fill="#a67c52"/>
@@ -382,6 +390,7 @@
           <li>After fixing: <code>git add</code> the file, then <code>git commit</code> or continue rebase/merge.</li>
         </ul>
         <div class="animation-panel" id="panel-conflict">
+          <button class="replay-btn" data-anim="conflict" aria-label="Replay animation">↺ Replay</button>
           <svg id="anim-conflict" viewBox="0 0 360 160" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Animation: two edits colliding on the same lines">
             <rect x="60" y="40" width="240" height="80" rx="4" fill="#fff" stroke="#c9a882"/>
             <text class="conflict-line-a" x="75" y="65" font-size="10" fill="#6b8cae">your:  color: blue;</text>
@@ -421,6 +430,7 @@
           <li>Request reviewers early; address feedback with new commits or replies.</li>
         </ul>
         <div class="animation-panel" id="panel-pr">
+          <button class="replay-btn" data-anim="pr" aria-label="Replay animation">↺ Replay</button>
           <svg id="anim-pr" viewBox="0 0 360 160" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Animation: pull request review and merge flow">
             <path class="pr-branch" d="M 50 100 L 120 100 L 120 50 L 180 50" fill="none" stroke="#6b8cae" stroke-width="3"/>
             <rect class="pr-card" x="200" y="35" width="120" height="70" rx="6" fill="#fff" stroke="#a67c52" stroke-width="2"/>
@@ -461,6 +471,7 @@
           <li>Labels like <code>bug</code>, <code>enhancement</code>, <code>good first issue</code> help triage.</li>
         </ul>
         <div class="animation-panel" id="panel-issue">
+          <button class="replay-btn" data-anim="issue" aria-label="Replay animation">↺ Replay</button>
           <svg id="anim-issue" viewBox="0 0 360 160" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Animation: issue card moving across a board">
             <rect class="board-col" x="40" y="50" width="70" height="80" rx="4" fill="#ebe4d4" stroke="#c9a882"/>
             <text x="75" y="68" text-anchor="middle" font-size="9" fill="#5c5248">To do</text>
